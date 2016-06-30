@@ -1,4 +1,3 @@
-## Features
 To use any of the features described below, you must hold the corresponding item.
 
 #### Quick Navigation:
@@ -23,7 +22,7 @@ This tool allows you to select an area, which is used by the following tools: [P
 * Press the right mouse button to remove the current selection.
 
 ![Selection Tool](https://raw.githubusercontent.com/Silverfeelin/Starbound-WEdit/master/readme/selection-new.png "Selection Tool")  
-[Back to Features](#features)
+[Back to Top](#)
 
 #### Layer Tool
 This tool allows you to select either the foreground or background layer in the world, which is used by the following tools: [Replace Tool](#replace-tool), [Modifier](#modifier), [Ruler](#ruler).
@@ -32,7 +31,7 @@ This tool allows you to select either the foreground or background layer in the 
 * Press the right mouse button to select the background layer.
 
 ![Layer Tool](https://raw.githubusercontent.com/Silverfeelin/Starbound-WEdit/master/readme/layer-new.png "Layer Tool")  
-[Back to Features](#features)
+[Back to Top](#)
 
 #### Color Picker
 This tool allows you to select your active block, which is used by the following tools: [Paint Bucket](#paint-bucket), [Replace Tool](#replace-tool), [Pencil](#pencil), [Ruler](#ruler).
@@ -41,7 +40,7 @@ This tool allows you to select your active block, which is used by the following
 * Press the right mouse button while hovering over a block in the background to select it.
 
 ![Color Picker](https://raw.githubusercontent.com/Silverfeelin/Starbound-WEdit/master/readme/colorpicker-new.png "Color Picker")  
-[Back to Features](#features)
+[Back to Top](#)
 
 #### Paint Bucket
 This tool allows you to fill an empty space in your current selection.  
@@ -51,7 +50,7 @@ Requires selections made with the [Selection Tool](#selection-tool) and the [Col
 * Press the right mouse button to fill empty space in the background.
 
 ![Paint Bucket](https://raw.githubusercontent.com/Silverfeelin/Starbound-WEdit/master/readme/paintbucket-new.png "Paint Bucket")  
-[Back to Features](#features)
+[Back to Top](#)
 
 #### Eraser
 This tool allows you to remove all blocks in your current selection.  
@@ -61,7 +60,7 @@ Requires selections made with the [Selection Tool](#selection-tool) and the [Col
 * Press the right mouse button to erase blocks in the background.
 
 ![Eraser](https://raw.githubusercontent.com/Silverfeelin/Starbound-WEdit/master/readme/eraser-new.png "Eraser")  
-[Back to Features](#features)
+[Back to Top](#)
 
 #### Replace Tool
 This tool allows you to replace a specific or all blocks in your current selection with a new one.
@@ -71,7 +70,7 @@ Requires selections made with the [Selection Tool](#selection-tool), [Layer Tool
 * Press the right mouse button to replace all blocks.
 
 ![Replace Tool](https://raw.githubusercontent.com/Silverfeelin/Starbound-WEdit/master/readme/replace-new.png "Replace Tool")  
-[Back to Features](#features)
+[Back to Top](#)
 
 #### Pencil
 This tool allows you to freely draw. Existing blocks will be replaced when you draw over them.  
@@ -81,7 +80,7 @@ Requires a selection made with the [Color Picker](#color-picker).
 * Hold the right mouse button down to draw in the background.
 
 ![Pencil](https://raw.githubusercontent.com/Silverfeelin/Starbound-WEdit/master/readme/pencil-new.png "Pencil")  
-[Back to Features](#features)
+[Back to Top](#)
 
 #### Stamp
 This tool allows you to copy all blocks, objects, liquids and matmods in your current selection. After that, you can paste the copied area elsewhere.  
@@ -91,7 +90,7 @@ Requires a selection made with the [Selection Tool](#selection-tool).
 * Press the right mouse button to paste the copy. The bottom left corner of your current selection is used to determine the paste area.
 
 ![Stamp](https://raw.githubusercontent.com/Silverfeelin/Starbound-WEdit/master/readme/stamp-new.png "Stamp")  
-[Back to Features](#features)
+[Back to Top](#)
 
 #### Modifier
 This tool allows you to apply matmods to blocks. Matmods are modifications to blocks, such as grass or minerals.  
@@ -101,7 +100,7 @@ Requires a selection made with the [Layer Tool](#layer-tool).
 * Press the right mouse button to scroll through the list of available matmods.
 
 ![Modifier](https://raw.githubusercontent.com/Silverfeelin/Starbound-WEdit/master/readme/modifier-new.png "Modifier")  
-[Back to Features](#features)
+[Back to Top](#)
 
 #### Ruler
 This tool allows you to draw straight lines between two points.  
@@ -111,7 +110,7 @@ Requires selections made with the [Layer Tool](#layer-tool) and the [Color Picke
 * Press the right mouse button to fill the selection.
 
 ![Ruler](https://raw.githubusercontent.com/Silverfeelin/Starbound-WEdit/master/readme/ruler-new.png "Ruler")  
-[Back to Features](#features)
+[Back to Top](#)
 
 #### Hydrator
 This tool allows you to fill your current selection with a liquid.  
@@ -121,7 +120,7 @@ Requires a selection made with the [Selection Tool](#selection-tool).
 * Press the right mouse button to scroll through the available liquids.
 
 ![Hydrator](https://raw.githubusercontent.com/Silverfeelin/Starbound-WEdit/master/readme/hydrator-new.png "Hydrator")  
-[Back to Features](#features)
+[Back to Top](#)
 
 #### Dehydrator
 This tool allows you to drain all liquids in your current selection.  
@@ -130,7 +129,7 @@ Requires a selection made with the [Selection Tool](#selection-tool).
 * Press the left mouse button to drain the selection.
 
 ![Dehydrator](https://raw.githubusercontent.com/Silverfeelin/Starbound-WEdit/master/readme/dehydrator-new.png "Dehydrator")  
-[Back to Features](#features)
+[Back to Top](#)
 
 #### Undo Tool
 This tool allows you to undo any action from the following tools: [Paint Bucket](#paint-bucket), [Eraser](#eraser), [Replace Tool](#replace-tool), [Stamp](#stamp).
@@ -139,4 +138,4 @@ This tool allows you to undo any action from the following tools: [Paint Bucket]
 * Press the right mouse button to remove the last step in your undo history, and thus go back a step.
 
 ![Undo Tool](https://raw.githubusercontent.com/Silverfeelin/Starbound-WEdit/master/readme/undo-new.png "Undo Tool")  
-[Back to Features](#features)
+[Back to Top](#)
