@@ -11,6 +11,9 @@ To use any of the features described below, you must hold the corresponding item
 * [Block Pinner](#block-pinner)
 * [Block](#block)
 * [Stamp](#stamp)
+* [Flip Tool](#flip-tool)
+* [Schematic Maker](#schematic-maker)
+* [Schematic](#schematic)
 * [Modifier](#modifier)
 * [MatMod Pinner](#matmod-pinner)
 * [MatMod](#matmod)
@@ -112,6 +115,36 @@ Requires a selection made with the [Selection Tool](#selection-tool).
 * Press the right mouse button to paste the copy. The bottom left corner of your current selection is used to determine the paste area.
 
 ![Stamp](https://raw.githubusercontent.com/Silverfeelin/Starbound-WEdit/master/readme/stamp-new.png "Stamp")  
+[Back to Top](#)
+
+#### Flip Tool
+This tool allows you to flip the copy made by the [Stamp](#stamp) horizontally or vertically. Everything in the copy will be flipped.
+
+Keep in mind that flipping the copy vertically can can issues with objects, material mods and liquids.
+
+* Press the left mouse button to flip the copy horizontally.
+* Press the right mouse button to flip the copy vertically.
+
+![Flip Tool](https://raw.githubusercontent.com/Silverfeelin/Starbound-WEdit/master/readme/flip-new.png "Flip Tool")  
+[Back to Top](#)
+
+#### Schematic Maker
+This tool allows you to create a schematic item for the current selection. The copy is identical to a copy made using the [Stamp](#stamp), but will be bound to a new item that will be given to you.  
+Requires a selection made with the [Selection Tool](#selection-tool).
+
+* Press the left mouse button to create a schematic for the current selection.
+
+![Schematic Maker](https://raw.githubusercontent.com/Silverfeelin/Starbound-WEdit/master/readme/schematicmaker-new.png "Schematic Maker")  
+[Back to Top](#)
+
+#### Schematic
+This tool allows you to create a schematic item for the current selection. The copy is identical to a copy made using the [Stamp](#stamp), but will be bound to a new item that will be given to you. 
+Requires a selection made with the [Selection Tool](#selection-tool).
+
+* Press the left mouse button to paste the schematic. The bottom left corner of your current selection is used to determine the paste area.
+* Press the right mouse button to delete the schematic from the script's storage. Note that this can **not** be undone!
+
+![Schematic](https://raw.githubusercontent.com/Silverfeelin/Starbound-WEdit/master/readme/schematic-new.png "Schematic")  
 [Back to Top](#)
 
 #### Modifier
