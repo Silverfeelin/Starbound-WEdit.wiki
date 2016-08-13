@@ -22,15 +22,18 @@ There are some configurable settings in WEdit. To configure these, you need to o
 ### Configurable Options
 
 #### NoClip Bind
-*Default: `g`*  
+*Default: `g`*
+
 The keybind used to enable or disable the NoClip feature. The syntax can be found in the [overview of the Starbound Keybinds library](https://github.com/Silverfeelin/Starbound-Keybinds#syntax-options).
 
 #### NoClip Speed
-*Default: `0.75`*  
+*Default: `0.75`*
+
 The speed at which your character moves in blocks per game tick.
 
 #### Iteration Delay
-*Default: 15*  
+*Default: 15*
+
 The delay between each iterations of various actions, such as pasting copies or filling terrain, in game ticks.  
 
 It is recommended to keep this value higher than `10` (on servers) for the following reasons:
@@ -38,17 +41,20 @@ It is recommended to keep this value higher than `10` (on servers) for the follo
 * Sending too many requests to the server may cause server instabilities, or get you into trouble for other reasons.
 
 #### Double Iterations
-*Default: unchecked*  
+*Default: unchecked*
+
 If true, doubles the amount of iterations needed for various actions and halves the delay between each iteration.
 
 This is highly recommended in single-player, as it can speed up actions drastically while being more reliable than simply decreasing the [Iteration Delay](#iteration-delay).
 
 #### Clear All Schematics
-*Default: unchecked*  
+*Default: unchecked*
+
 Clears all schematics stored by the Schematic Maker. This is recommended when you have made a bunch of schematics in the past that you no longer use.
 
 After schematics have been reset, the value will automatically reset to false.
 
 #### Debug Line Spacing
-*Default: `1`*  
+*Default: `1`*
+
 The distance between each line displayed below your character when holding a tool, in blocks.
