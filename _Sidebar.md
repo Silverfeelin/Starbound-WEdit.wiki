@@ -2,3 +2,4 @@
 
 * [[Home]]
 * [[Features]]
+* [[Settings Interface]]
