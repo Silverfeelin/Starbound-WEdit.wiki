@@ -16,6 +16,7 @@ See the [Usage](https://github.com/Silverfeelin/Starbound-WEdit#usage) instructi
 * [Schematic Maker](#schematic-maker)
 * [Schematic](#schematic)
 * [Modifier](#modifier)
+* [MatMod Remover](#matmod-remover)
 * [MatMod Pinner](#matmod-pinner)
 * [MatMod](#matmod)
 * [Ruler](#ruler)
@@ -156,6 +157,15 @@ Requires a selection made with the [Layer Tool](#layer-tool).
 * Press the right mouse button to scroll through the list of available matmods.
 
 ![Modifier](https://raw.githubusercontent.com/Silverfeelin/Starbound-WEdit/master/readme/modifier-icon.png "Modifier")  
+[Back to Top](#)
+
+#### MatMod Remover
+This tool allows you to remove matmods from blocks. Matmods are modifications to blocks, such as grass or minerals. As some matmods can not be removed without breaking the block, some blocks will be broken and replaced.
+
+* Hold the left mouse button down to remove matmods from blocks you're hovering over in the foreground.
+* Hold the right mouse button down to remove matmods from blocks you're hovering over in the background.
+
+![MatMod Remover](https://raw.githubusercontent.com/Silverfeelin/Starbound-WEdit/80bd519a4a81cbe21593f3dadbcca7d253c28364/readme/modremover-icon.png "MatMod Remover")  
 [Back to Top](#)
 
 #### MatMod Pinner
