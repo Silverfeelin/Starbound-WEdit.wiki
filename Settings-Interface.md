@@ -32,7 +32,7 @@ The keybind used to enable or disable the NoClip feature. The syntax can be foun
 The speed at which your character moves in blocks per game tick.
 
 #### Iteration Delay
-*Default: 15*
+*Default: `15`*
 
 The delay between each iterations of various actions, such as pasting copies or filling terrain, in game ticks.  
 
