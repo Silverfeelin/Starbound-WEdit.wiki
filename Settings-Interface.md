@@ -58,3 +58,24 @@ After schematics have been reset, the value will automatically reset to false.
 *Default: `1`*
 
 The distance between each line displayed below your character when holding a tool, in blocks.
+
+#### Brush Shape
+*Default: `square`*
+
+The shape of the brush, affecting blocks and materials placed using the Pencil, pinned Blocks and pinned MatMods.
+Available options are `square` and `circle`.
+
+#### Pencil Size/Radius
+*Default: `1`*
+
+The size of one side (`square` Brush Shape) or the radius (`circle` Brush Shape) for the Pencil tool. The radius does not include the center block.
+
+#### Block Size/Radius
+*Default: `1`*
+
+The size of one side (`square` Brush Shape) or the radius (`circle` Brush Shape) for pinned Blocks. The radius does not include the center block.
+
+#### MatMod Size/Radius
+*Default: `1`*
+
+The size of one side (`square` Brush Shape) or the radius (`circle` Brush Shape) for pinned MatMods. The radius does not include the center block.
