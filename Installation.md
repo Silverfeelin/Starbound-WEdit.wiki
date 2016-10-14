@@ -13,3 +13,6 @@ Note that any other dash tech mods will most likely cause conflicts. You can cho
  * Place the tech console down and activate the tech from the tech console.
 * Bind `WEdit Toggle Noclip` in the controls menu. In `/debug`, it will show *Press 'g'* regardless of your choice.
  * The actual bind used is `PlayerTechAction2`. Other mods that use this bind may cause conflicts.
+
+## The mod is all set up!
+Next: [[Usage]]
