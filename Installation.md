@@ -1,5 +1,4 @@
-WEdit is a standalone `dash` tech mod. This means that there are no other requirements to use the mod.
-
+WEdit is a standalone `dash` tech mod. This means that there are no other requirements to use the mod.  
 Having that said, if you want to access some advanced settings you'll need to install the [Manipulated UI](https://github.com/Silverfeelin/Starbound-ManipulatedUI) mod.
 
 Note that any other dash tech mods will most likely cause conflicts. You can choose to disable other mods to use WEdit, or you can manually resolve the issue by [making WEdit use a different tech](https://github.com/Silverfeelin/Starbound-WEdit/wiki/Using-a-different-Tech).
