@@ -19,3 +19,6 @@ To use any of the features WEdit offers, you must first obtain all WEdit Tools. 
 By holding one of the WEdit tools, you can access the corresponding feature. The usage of each feature is described in the [Features](https://github.com/Silverfeelin/Starbound-WEdit/wiki/Features) section. Generally, the left and right mouse buttons (primary fire and alt fire) are used to activate the items.
 
 You can also toggle the built-in noclip mode by pressing your second tech action key (<kbd>G</kbd> by default).
+
+### You're all set!
+Next: [[Features]]
