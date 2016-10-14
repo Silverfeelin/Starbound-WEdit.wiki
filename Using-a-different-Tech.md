@@ -7,7 +7,7 @@ If you have other `dash` tech mods, you might want to consider using a different
  * eg. `\assets\tech\jump\multijump.lua` to `\unpackedWEdit\tech\jump\multijump.lua`.
 * Open the new tech script in a text editor of your choice.
 * Start a new line following the line `function init()`, and place the code below on this new line.
-```
+```lua
 require "/scripts/weditController.lua"
 ```
 * Save the file.
