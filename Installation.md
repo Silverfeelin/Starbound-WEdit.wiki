@@ -1,5 +1,15 @@
 WEdit is a standalone `dash` tech mod. This means that there are no other requirements to use the mod.  
-Having that said, if you want to access some advanced settings you'll need to install the [Manipulated UI](https://github.com/Silverfeelin/Starbound-ManipulatedUI) mod.
+
+### Recommended Mods
+
+There are some recommended mods that add to WEdit, but WEdit will function as expected without them.
+
+Mod | Functionality
+--- | ---
+[Manipulated UI](https://github.com/Silverfeelin/Starbound-ManipulatedUI) | This mod allows you to tweak several settings through the matter manipulator upgrade interface.
+[Item Interfaces](https://github.com/Silverfeelin/Starbound-ItemInterfaces) | This mod allows you to utilize the [[Compact Interface]].
+
+### Installation
 
 Note that any other dash tech mods will most likely cause conflicts. You can choose to disable other mods to use WEdit, or you can manually resolve the issue by [making WEdit use a different tech](https://github.com/Silverfeelin/Starbound-WEdit/wiki/Using-a-different-Tech).
 
