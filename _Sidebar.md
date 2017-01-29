@@ -2,6 +2,7 @@
 * [[Installation]]
 * [[Usage]]
 * [[Features]]
+* [[Compact Interface]]
 
 ----
 
