@@ -23,6 +23,7 @@ See the [Usage](https://github.com/Silverfeelin/Starbound-WEdit#usage) instructi
 * [Hydrator](#hydrator)
 * [Dehydrator](#dehydrator)
 * [Undo Tool](#undo-tool)
+* [All In One Tool](#all-in-one-tool)
 
 #### Selection Tool
 This tool allows you to select an area, which is used by the following tools: [Paint Bucket](#paint-bucket), [Eraser](#eraser), [Replace Tool](#replace-tool), [Stamp](#stamp), [Hydrator](#hydrator), [Dehydrator](#dehydrator).
@@ -222,4 +223,11 @@ This tool allows you to undo any action from the following tools: [Paint Bucket]
 * Press the right mouse button to remove the last step in your undo history, and thus go back a step.
 
 ![Undo Tool](https://raw.githubusercontent.com/Silverfeelin/Starbound-WEdit/master/readme/undo-icon.png "Undo Tool")  
+[Back to Top](#)
+
+#### All In One Tool
+This tool allows you to do just about anything. By selecting an action in the [[Compact Interface]], this tool will behave as the selected tool. The interface must remain open while using this tool.
+
+![All In One Tool](https://raw.githubusercontent.com/Silverfeelin/Starbound-WEdit/master/readme/allinone.png "All In One")
+
 [Back to Top](#)
