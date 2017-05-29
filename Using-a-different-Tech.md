@@ -4,7 +4,7 @@ If you have other `dash` tech mods, you might want to consider using a different
 * Remove `/tech/dash/dash.lua` from the unpacked mod.
 * Copy a different tech script from unpacked assets for the current version of the game.
 * Place the copied tech script in the unpacked WEdit folder. Make sure the file name and directories match up with those of the game assets
- * eg. `\assets\tech\jump\multijump.lua` to `\unpackedWEdit\tech\jump\multijump.lua`.
+  * eg. `\assets\tech\jump\multijump.lua` to `\unpackedWEdit\tech\jump\multijump.lua`.
 * Open the new tech script in a text editor of your choice.
 * Start a new line following the line `function init()`, and place the code below on this new line.
 ```lua
