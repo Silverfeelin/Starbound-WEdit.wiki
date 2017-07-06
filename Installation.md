@@ -21,7 +21,7 @@ Note that any other dash tech mods will most likely cause conflicts. You can cho
  * Use `/enabletech dash`. This requires `/admin` mode to be enabled.
  * Use `/spawnitem techconsole` with your cursor pointed near your character. This also requires `/admin` mode to be enabled.
  * Place the tech console down and activate the tech from the tech console.
-* Bind `WEdit Toggle Noclip` in the controls menu. In `/debug`, it will show *Press 'g'* regardless of your choice.
+* Bind `WEdit Toggle Noclip` in the game controls menu. In `/debug`, it will show *Press 'g'* regardless of your choice.
  * The actual bind used is `PlayerTechAction2`. Other mods that use this bind may cause conflicts.
 
 ### The mod is all set up!
