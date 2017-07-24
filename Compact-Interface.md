@@ -1,4 +1,4 @@
-The compact interface can be used to access all content WEdit offers through one tool.
+The compact interface can be used to access a lot of content WEdit offers through one tool.
 
 ![Compact Interface](https://raw.githubusercontent.com/Silverfeelin/Starbound-WEdit/master/readme/compact.png "Compact Interface")  
 *Preview of the compact interface*
