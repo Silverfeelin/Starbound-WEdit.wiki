@@ -7,7 +7,7 @@ The compact interface can be used to access a lot of content WEdit offers throug
 
 * The most recent version of [Remote Interfaces](https://github.com/Mehgugs/Starbound-RemoteInterfaces/releases).
   * WEdit versions older than v1.3.2.1 use [Item Interfaces](https://github.com/Silverfeelin/Starbound-ItemInterfaces/releases) instead.
-* If you don't have the tools `WE_CompactInterface` and `WE_AllInOne`, use the item box again (see [[Usage]]).
+* If you don't have the tools `WE_CompactInterface` and `WE_AllInOne`, use the item box again.
 
 ### Usage
 
