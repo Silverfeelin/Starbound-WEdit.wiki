@@ -104,7 +104,7 @@ This tool is not part of the [Compact Interface](https://github.com/Silverfeelin
 * Hold the right mouse button down to paint tiles in the background.
 * Hold shift and press the left or right mouse button to open the Dye Picker interface.
 
-![Dye](https://raw.githubusercontent.com/Silverfeelin/Starbound-WEdit/master/readme/dye-icon.png"Dye")  
+![Dye](https://raw.githubusercontent.com/Silverfeelin/Starbound-WEdit/master/readme/dye-icon.png "Dye")  
 [Back to Top](#)
 
 #### Block Pinner
