@@ -1,3 +1,5 @@
+> Documentation written for WEdit version: [v1.3.3](https://github.com/Silverfeelin/Starbound-WEdit/releases)
+
 To use any of the features described below, you must hold the corresponding item.  
 See the [Usage](https://github.com/Silverfeelin/Starbound-WEdit#usage) instructions for more information on this matter.
 
