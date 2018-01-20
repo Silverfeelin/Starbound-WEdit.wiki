@@ -1,7 +1,6 @@
 > Documentation written for WEdit version: [v1.3.3](https://github.com/Silverfeelin/Starbound-WEdit/releases)
 
-**If you haven't done so already, please follow the [Installation](https://github.com/Silverfeelin/Starbound-WEdit/wiki/Installation) section before moving on.**
-
+**If you haven't done so already, please follow the [Installation](https://github.com/Silverfeelin/Starbound-WEdit/wiki/Installation) stepsbefore moving on.**
 
 #### Debug
 
