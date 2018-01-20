@@ -1,3 +1,5 @@
+> Documentation written for WEdit version: [v1.3.3](https://github.com/Silverfeelin/Starbound-WEdit/releases)
+
 WEdit is a standalone `dash` tech mod. This means that there are no other requirements to use the mod.  
 
 ### Recommended Mods
