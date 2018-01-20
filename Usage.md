@@ -23,7 +23,7 @@ You now have a decision to make. Do you want to use the compact interface, or do
 
 ##### Compact Interface
 
-The compact interface allows you to access all features by holding only one tool. You can switch between features by selecting them in a small interface, that you can move around on your screen.a
+The compact interface allows you to access all features by holding only one tool. You can switch between features by selecting them in a small interface, that you can move around on your screen.
 
 For instructions, please see [[Compact Interface]].
 
