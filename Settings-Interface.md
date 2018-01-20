@@ -1,17 +1,23 @@
-There are some configurable settings in WEdit. To configure these, you need to open an interface made accessible by the [Quickbar Mini](https://github.com/Silverfeelin/Starbound-Quickbar-Mini/releases) mod. Note that WEdit will work perfectly fine without this mod, so it's completely optional.
+> Documentation written for WEdit version: [v1.3.3](https://github.com/Silverfeelin/Starbound-WEdit/releases)
 
-#### Quick Navigation:
+There are some configurable settings in WEdit. To configure these, you need to open an interface made accessible by the [Quickbar Mini](https://github.com/Silverfeelin/Starbound-Quickbar-Mini/releases) mod. Note that WEdit will work perfectly fine without this mod, so it is completely optional.
+
+#### Quick Navigation
+
 * [Setting up the Interface](#setting-up-the-interface)
 * [Usage](#usage)
 * [Configurable Options](#configurable-options)
 
-![""](https://raw.githubusercontent.com/Silverfeelin/Starbound-WEdit/master/readme/interface.png "")
+#### Preview
+
+![](https://raw.githubusercontent.com/Silverfeelin/Starbound-WEdit/master/readme/interface.png)
 
 ### Setting up the Interface
+
 * Install the latest version of [Quickbar Mini](https://github.com/Silverfeelin/Starbound-Quickbar-Mini/releases) or [StardustLib](https://github.com/zetaPRIME/sb.StardustSuite/releases).
-  * WEdit will automatically detect if you have the mod installed, so no further steps are necessary.
 
 ### Usage
+
 * Open the Quickbar.  
 ![""](https://raw.githubusercontent.com/Silverfeelin/Starbound-WEdit/master/readme/openInterface.png "")
 * Select WEdit Settings from the available options.  
@@ -21,9 +27,9 @@ There are some configurable settings in WEdit. To configure these, you need to o
 ### Configurable Options
 
 #### NoClip Bind
-*Default: `g`*
+*Default: `g` or `specialTwo`*
 
-The keybind used to enable or disable the NoClip feature. The syntax can be found in the [overview of the Starbound Keybinds library](https://github.com/Silverfeelin/Starbound-Keybinds#syntax-options).
+The keybind used to enable or disable noclipping. The syntax can be found in the [overview of the Starbound Keybinds library](https://github.com/Silverfeelin/Starbound-Keybinds#syntax-options).
 
 #### NoClip Speed
 *Default: `0.75`*
