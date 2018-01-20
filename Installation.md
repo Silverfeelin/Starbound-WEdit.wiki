@@ -6,8 +6,9 @@ There are some recommended mods that add to WEdit, but WEdit will function as ex
 
 Mod | Functionality
 --- | ---
-[Manipulated UI](https://github.com/Silverfeelin/Starbound-ManipulatedUI) | This mod allows you to tweak several settings through the matter manipulator upgrade interface.
-[Item Interfaces](https://github.com/Silverfeelin/Starbound-ItemInterfaces) | This mod allows you to utilize the [[Compact Interface]].
+[Quickbar](https://github.com/Silverfeelin/Starbound-Quickbar-Mini/releases) | With this mod you can tweak several WEdit settings through the matter manipulator upgrade interface.
+[Remote Interfaces](https://github.com/Mehgugs/Starbound-RemoteInterfaces/releases) | This mod allows you to utilize the [[Compact Interface]]. **Used by WEdit version 1.3.2 and higher**.
+[Item Interfaces](https://github.com/Silverfeelin/Starbound-ItemInterfaces/releases) | This mod allows you to utilize the [[Compact Interface]]. **Used by WEdit version 1.3.1 and lower**.
 
 ### Installation
 
