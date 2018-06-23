@@ -6,7 +6,7 @@ See the [Usage](https://github.com/Silverfeelin/Starbound-WEdit#usage) instructi
 **Note: Some images show outdated usage information.  
 Please refer to the written information or the updated information in-game.**
 
-#### Quick Navigation:
+### Quick Navigation
 
 [allinone]: https://raw.githubusercontent.com/Silverfeelin/Starbound-WEdit/master/readme/actions/allinone.png
 [selection]: https://raw.githubusercontent.com/Silverfeelin/Starbound-WEdit/master/readme/actions/cursor.png
