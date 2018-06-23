@@ -278,3 +278,11 @@ This tool allows you to undo any action from the following tools: [Paint Bucket]
 ![Undo Tool](https://raw.githubusercontent.com/Silverfeelin/Starbound-WEdit/master/readme/undo-icon.png "Undo Tool")  
 
 <div align="right"><a href="#">Back to Top</a></div>
+
+### Info Toggle
+
+The info toggle is only available in the [[Compact Interface]].
+
+Selecting this option will disable or enable the debug information displayed below your character. It is not recommended to disable the information if you're not familiar with WEdit.
+
+<div align="right"><a href="#">Back to Top</a></div>
