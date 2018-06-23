@@ -10,8 +10,6 @@ The compact interface can be used to access a lot of the content WEdit offers th
 * WEdit **v1.3.2.1** or higher: [Remote Interfaces](https://github.com/Mehgugs/Starbound-RemoteInterfaces/releases).
 * WEdit **v1.3.2** or lower: [Item Interfaces](https://github.com/Silverfeelin/Starbound-ItemInterfaces/releases).
 
-The mods don't conflict, so it doesn't hurt to install both.
-
 ### Obtaining the All In One tool
 
 * Craft the `WE_AllIneOne` item from your crafting menu (<kbd>C</kbd> by default).
