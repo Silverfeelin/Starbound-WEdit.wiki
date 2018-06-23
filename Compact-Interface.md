@@ -10,7 +10,7 @@ The compact interface can be used to access a lot of the content WEdit offers th
 * WEdit **v1.3.2.1** or higher: [Remote Interfaces](https://github.com/Mehgugs/Starbound-RemoteInterfaces/releases).
 * WEdit **v1.3.2** or lower: [Item Interfaces](https://github.com/Silverfeelin/Starbound-ItemInterfaces/releases).
 
-The mods don't conflict, so it doesn't hurt to install both (unless a mod is outdated).
+The mods don't conflict, so it doesn't hurt to install both.
 
 ### Obtaining the All In One tool
 
@@ -21,7 +21,7 @@ The mods don't conflict, so it doesn't hurt to install both (unless a mod is out
 
 ### Usage
 
-You must be holding the `WE_AllInOne` item to use it (obviously).
+You must be holding the `WE_AllInOne` item to use it.
 
 * With the compact interface closed, simply press the left or right mouse button to open the compact interface.
 * Move the interface wherever you want.
