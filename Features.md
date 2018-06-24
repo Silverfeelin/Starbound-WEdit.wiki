@@ -1,4 +1,4 @@
-> Documentation written for WEdit version: [v1.3.3](https://github.com/Silverfeelin/Starbound-WEdit/releases)
+> Documentation written for WEdit version: [v1.3.3.1](https://github.com/Silverfeelin/Starbound-WEdit/releases)
 
 To use any of the features described below, you must hold the corresponding item or select the feature in the [[Compact Interface]].  
 See the [Usage](https://github.com/Silverfeelin/Starbound-WEdit#usage) instructions for more information on this matter.
@@ -30,12 +30,17 @@ Please refer to the written information or the updated information in-game.**
 [flip]: https://raw.githubusercontent.com/Silverfeelin/Starbound-WEdit/master/readme/actions/flip.png
 [undo]: https://raw.githubusercontent.com/Silverfeelin/Starbound-WEdit/master/readme/actions/undo.png
 [info]: https://raw.githubusercontent.com/Silverfeelin/Starbound-WEdit/master/readme/actions/info.png
+[calibrator]: https://raw.githubusercontent.com/Silverfeelin/Starbound-WEdit/master/readme/actions/calibrator.png
+
+**All in one**
+
+[![][allinone]](#all-in-one-tool)
 
 **Features**
 
 | [![][selection]](#selection-tool) | [![][ruler]](#ruler) | [![][colorpicker]](#color-picker) | [![][blockpinner]](#block-pinner) | [![][matmodpinner]](#matmod-pinner) | [![][dye]](#dye-tool) | [![][modifier]](#modifier) | [![][matmodremover]](#matmod-remover) | [![][hydrator]](#hydrator) | [![][dehydrator]](#dehydrator) |
 |---|---|---|---|---|---|---|---|---|---|
-| [![][pencil]](#pencil) | [![][paintbucket]](#paint-bucket) | [![][eraser]](#eraser) | [![][replace]](#replace-tool) | [![][stamp]](#stamp) | [![][schematicmaker]](#schematic-maker) | [![][flip]](#flip-tool) | [![][undo]](#undo-tool) | [![][allinone]](#all-in-one-tool) | [![][info]](#info-toggle) |
+| [![][pencil]](#pencil) | [![][paintbucket]](#paint-bucket) | [![][eraser]](#eraser) | [![][replace]](#replace-tool) | [![][stamp]](#stamp) | [![][schematicmaker]](#schematic-maker) | [![][flip]](#flip-tool) | [![][undo]](#undo-tool) | [![][calibrator]](#calibrator) | [![][info]](#info-toggle) |
 
 **Generated items**
 
@@ -276,6 +281,17 @@ This tool allows you to undo any action from the following tools: [Paint Bucket]
 * Press the right mouse button to remove the last step in your undo history, and thus go back a step.
 
 ![Undo Tool](https://raw.githubusercontent.com/Silverfeelin/Starbound-WEdit/master/readme/undo-icon.png "Undo Tool")  
+
+<div align="right"><a href="#">Back to Top</a></div>
+
+### Calibrator
+This tool will calibrate the [iteration delay](https://github.com/Silverfeelin/Starbound-WEdit/wiki/Settings-Interface#iteration-delay). The iteration delay determines how fast a lot of other tools operate.
+
+The use of this tool can make WEdit work faster or smoother depending on your machine and server connection. If actions aren't completing successfully, it is recommended to increase the delay in the [[Settings Interface]].
+
+* Press the left mouse button to calibrate.
+
+![Calibrator](https://raw.githubusercontent.com/Silverfeelin/Starbound-WEdit/master/readme/calibrator-icon.png "Calibrator")  
 
 <div align="right"><a href="#">Back to Top</a></div>
 
