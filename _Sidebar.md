@@ -8,4 +8,5 @@
 
 ### Other Useful Pages
 * [[Settings Interface]]
+* [[Adding Content]]
 * [[Using a different Tech]]
