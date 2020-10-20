@@ -15,6 +15,7 @@ Please refer to the written information or the updated information in-game.**
 [blockpinner]: https://raw.githubusercontent.com/Silverfeelin/Starbound-WEdit/master/readme/actions/blockpinner.png
 [block]: https://raw.githubusercontent.com/Silverfeelin/Starbound-WEdit/master/readme/actions/block.png
 [dye]: https://raw.githubusercontent.com/Silverfeelin/Starbound-WEdit/master/readme/actions/dye.png
+[hue]: https://raw.githubusercontent.com/Silverfeelin/Starbound-WEdit/master/readme/actions/hue.png
 [modifier]: https://raw.githubusercontent.com/Silverfeelin/Starbound-WEdit/master/readme/actions/modifier.png
 [matmodremover]: https://raw.githubusercontent.com/Silverfeelin/Starbound-WEdit/master/readme/actions/modremover.png
 [matmodpinner]: https://raw.githubusercontent.com/Silverfeelin/Starbound-WEdit/master/readme/actions/modpinner.png
@@ -22,7 +23,9 @@ Please refer to the written information or the updated information in-game.**
 [hydrator]: https://raw.githubusercontent.com/Silverfeelin/Starbound-WEdit/master/readme/actions/hydrator.png
 [dehydrator]: https://raw.githubusercontent.com/Silverfeelin/Starbound-WEdit/master/readme/actions/dehydrator.png
 [pencil]: https://raw.githubusercontent.com/Silverfeelin/Starbound-WEdit/master/readme/actions/pencil.png
+[pencilRandom]: https://raw.githubusercontent.com/Silverfeelin/Starbound-WEdit/master/readme/actions/randomPencil.png
 [paintbucket]: https://raw.githubusercontent.com/Silverfeelin/Starbound-WEdit/master/readme/actions/fill.png
+[paintbucketRandom]: https://raw.githubusercontent.com/Silverfeelin/Starbound-WEdit/master/readme/actions/randomFill.png
 [eraser]: https://raw.githubusercontent.com/Silverfeelin/Starbound-WEdit/master/readme/actions/eraser.png
 [replace]: https://raw.githubusercontent.com/Silverfeelin/Starbound-WEdit/master/readme/actions/replace.png
 [stamp]: https://raw.githubusercontent.com/Silverfeelin/Starbound-WEdit/master/readme/actions/stamp.png
@@ -38,9 +41,9 @@ Please refer to the written information or the updated information in-game.**
 
 **Features**
 
-| [![][selection]](#selection-tool) | [![][ruler]](#ruler) | [![][colorpicker]](#color-picker) | [![][blockpinner]](#block-pinner) | [![][matmodpinner]](#matmod-pinner) | [![][dye]](#dye-tool) | [![][modifier]](#modifier) | [![][matmodremover]](#matmod-remover) | [![][hydrator]](#hydrator) | [![][dehydrator]](#dehydrator) |
-|---|---|---|---|---|---|---|---|---|---|
-| [![][pencil]](#pencil) | [![][paintbucket]](#paint-bucket) | [![][eraser]](#eraser) | [![][replace]](#replace-tool) | [![][stamp]](#stamp) | [![][schematicmaker]](#schematic-maker) | [![][flip]](#flip-tool) | [![][undo]](#undo-tool) | [![][calibrator]](#calibrator) | [![][info]](#info-toggle) |
+| [![][selection]](#selection-tool) | [![][ruler]](#ruler) | [![][colorpicker]](#color-picker) | [![][blockpinner]](#block-pinner) | [![][matmodpinner]](#matmod-pinner) | [![][dye]](#dye-tool) | [![][hue]](#hue-tool) | [![][modifier]](#modifier) | [![][matmodremover]](#matmod-remover) | [![][hydrator]](#hydrator) | [![][dehydrator]](#dehydrator) |
+|---|---|---|---|---|---|---|---|---|---|---|
+| [![][pencil]](#pencil) | [![][pencilRandom]](#random-pencil) | [![][paintbucket]](#paint-bucket) | [![][paintbucketRandom]](#random-fill) | [![][eraser]](#eraser) | [![][replace]](#replace-tool) | [![][stamp]](#stamp) | [![][schematicmaker]](#schematic-maker) | [![][flip]](#flip-tool) | [![][undo]](#undo-tool) | [![][calibrator]](#calibrator) | [![][info]](#info-toggle) |
 
 **Generated items**
 
@@ -88,6 +91,19 @@ Requires selections made with the [Selection Tool](#selection-tool) and the [Col
 
 <div align="right"><a href="#">Back to Top</a></div>
 
+### Random Fill
+
+This tool acts similar to the Paint Bucket, but randomly fills an area based on a set percentage. The percentage can be set from 0-100 using a slider.  
+Requires a selection made with the [Selection Tool](#selection-tool). This tool uses the hue selected using the [Hue tool](#hue-tool).
+
+> If no block is selected, it will randomly break blocks instead.
+
+* Press the left mouse button to fill empty space in the foreground randomly.
+* Press the right mouse button to fill empty space in the background randomly.
+* Press either mouse button while holding shift to open the percentage picker interface.
+
+<div align="right"><a href="#">Back to Top</a></div>
+
 ### Eraser
 This tool allows you to remove all blocks in your current selection.  
 Requires selections made with the [Selection Tool](#selection-tool) and the [Color Picker](#color-picker).
@@ -122,8 +138,21 @@ Requires a selection made with the [Color Picker](#color-picker).
 
 <div align="right"><a href="#">Back to Top</a></div>
 
+### Random Pencil
+
+This tool acts similar to the Pencil, but randomly fills the brush based on a set percentage. The percentage can be set from 0-100 using a slider.  
+This tool uses the hue selected using the [Hue tool](#hue-tool).
+
+> Note that this tool will only draw once every time you click. This prevents filling the area completely because it will randomly draw each tick. It is recommended to use a larger brush size for this tool, which can be configured in the [settings interface](https://github.com/Silverfeelin/Starbound-WEdit/wiki/Settings-Interface).
+
+* Press the left mouse button to randomly draw blocks in the foreground.
+* Press the right mouse button to randomly draw blocks in the background.
+* Press either mouse button while holding shift to open the percentage picker interface.
+
+<div align="right"><a href="#">Back to Top</a></div>
+
 ### Dye Tool
-This tool allows you to set tile colors. The tool makes use of the pencil brush  (see [Settings Interface](https://github.com/Silverfeelin/Starbound-WEdit/wiki/Settings-Interface)).
+This tool allows you to set tile colors. The tool makes use of the pencil brush (see [Settings Interface](https://github.com/Silverfeelin/Starbound-WEdit/wiki/Settings-Interface)).
 
 You can select the color using the Dye Picker interface.
 
@@ -134,6 +163,19 @@ You can select the color using the Dye Picker interface.
 ![Dye](https://raw.githubusercontent.com/Silverfeelin/Starbound-WEdit/master/readme/dye-icon.png "Dye")
 
 <div align="right"><a href="#">Back to Top</a></div>
+
+### Hue Tool
+This tool allows you to hueshift tiles or select a hue for other tools. The tool makes use of the pencil brush (see [Settings Interface](https://github.com/Silverfeelin/Starbound-WEdit/wiki/Settings-Interface)).
+You can select a hue from existing foreground blocks or by using the hue picker interface.
+
+> Due to technical limitations tiles will have to be broken. Keep in mind that floating blocks can not be placed back after they're broken!
+
+* Hold the left mouse button down to paint tiles in the foreground.
+* Hold the right mouse button down to paint tiles in the background.
+* Hold shift and press the left mouse button to copy the hue of the block you're pointing at.
+* Hold shift and press the right mouse button to open the hue picker interface.
+
+![](https://raw.githubusercontent.com/Silverfeelin/Starbound-WEdit/master/readme/huePicker.png)
 
 ### Block Pinner
 This tool allows you to create an item dedicated to drawing a single block. Not hovering over a block while selecting gives you an item that erases blocks.
