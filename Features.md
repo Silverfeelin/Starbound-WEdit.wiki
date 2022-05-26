@@ -34,6 +34,7 @@ Please refer to the written information or the updated information in-game.**
 [undo]: https://raw.githubusercontent.com/Silverfeelin/Starbound-WEdit/master/readme/actions/undo.png
 [info]: https://raw.githubusercontent.com/Silverfeelin/Starbound-WEdit/master/readme/actions/info.png
 [calibrator]: https://raw.githubusercontent.com/Silverfeelin/Starbound-WEdit/master/readme/actions/calibrator.png
+[rotate]: https://raw.githubusercontent.com/Silverfeelin/Starbound-WEdit/master/readme/actions/rotate.png
 
 **All in one**
 
@@ -41,9 +42,9 @@ Please refer to the written information or the updated information in-game.**
 
 **Features**
 
-| [![][selection]](#selection-tool) | [![][ruler]](#ruler) | [![][colorpicker]](#color-picker) | [![][blockpinner]](#block-pinner) | [![][matmodpinner]](#matmod-pinner) | [![][dye]](#dye-tool) | [![][hue]](#hue-tool) | [![][modifier]](#modifier) | [![][matmodremover]](#matmod-remover) | [![][hydrator]](#hydrator) | [![][dehydrator]](#dehydrator) |
-|---|---|---|---|---|---|---|---|---|---|---|
-| [![][pencil]](#pencil) | [![][pencilRandom]](#random-pencil) | [![][paintbucket]](#paint-bucket) | [![][paintbucketRandom]](#random-fill) | [![][eraser]](#eraser) | [![][replace]](#replace-tool) | [![][stamp]](#stamp) | [![][schematicmaker]](#schematic-maker) | [![][flip]](#flip-tool) | [![][undo]](#undo-tool) | [![][calibrator]](#calibrator) | [![][info]](#info-toggle) |
+| [![][selection]](#selection-tool) | [![][ruler]](#ruler) | [![][colorpicker]](#color-picker) | [![][blockpinner]](#block-pinner) | [![][matmodpinner]](#matmod-pinner) | [![][dye]](#dye-tool) | [![][hue]](#hue-tool) | [![][modifier]](#modifier) | [![][matmodremover]](#matmod-remover) | [![][hydrator]](#hydrator) | [![][dehydrator]](#dehydrator) | [![][info]](#info-toggle) |
+|---|---|---|---|---|---|---|---|---|---|---|---|
+| [![][pencil]](#pencil) | [![][pencilRandom]](#random-pencil) | [![][paintbucket]](#paint-bucket) | [![][paintbucketRandom]](#random-fill) | [![][eraser]](#eraser) | [![][replace]](#replace-tool) | [![][stamp]](#stamp) | [![][schematicmaker]](#schematic-maker) | [![][flip]](#flip-tool) | [![][rotate]](#rotate-tool) | [![][undo]](#undo-tool) | [![][calibrator]](#calibrator)|
 
 **Generated items**
 
@@ -219,6 +220,14 @@ Keep in mind that flipping the copy vertically can can issues with objects, mate
 ![Flip Tool](https://raw.githubusercontent.com/Silverfeelin/Starbound-WEdit/master/readme/flip-icon.png "Flip Tool")  
 
 <div align="right"><a href="#">Back to Top</a></div>
+
+### Rotate Tool
+This tool allows you to rotate the copy made by the [Stamp](#stamp) horizontally or vertically. Everything but objects in the copy will be rotated.
+
+* Press the left mouse button to rotate the copy left (counterclockwise).
+* Press the right mouse button to rotate the copy right (clockwise).
+
+![RotateTool](https://raw.githubusercontent.com/Silverfeelin/Starbound-WEdit/master/readme/rotate-icon.png "Rotate Tool")  
 
 ### Schematic Maker
 This tool allows you to create a schematic item for the current selection. The copy is identical to a copy made using the [Stamp](#stamp), but will be bound to a new item that will be given to you.  
